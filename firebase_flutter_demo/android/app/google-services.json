@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "887227680514",
+    "project_id": "educloud-notes-demo",
+    "storage_bucket": "educloud-notes-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887227680514:android:e72f7f60fd282cf67a641b",
+        "android_client_info": {
+          "package_name": "com.educloud.firebase_flutter_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkxzJuoalBptgQpYm_B2gFzV9TXMeMRkc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

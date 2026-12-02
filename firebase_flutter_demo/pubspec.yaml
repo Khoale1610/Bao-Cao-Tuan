@@ -1,0 +1,38 @@
+name: firebase_flutter_demo
+description: "EduCloud Notes - Ứng dụng Demo Chương 5: Firebase & Android (Flutter + Dart) tích hợp Firebase Core, Authentication, Cloud Firestore và Firebase Storage."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Chương 5.1: Kết nối Firebase Core
+  firebase_core: ^3.13.0
+
+  # Chương 5.2: Xác thực người dùng với Firebase Authentication
+  firebase_auth: ^5.5.2
+
+  # Chương 5.3: Cơ sở dữ liệu NoSQL Cloud Firestore
+  cloud_firestore: ^5.6.6
+
+  # Chương 5.4: Lưu trữ tệp tin / hình ảnh với Firebase Storage
+  firebase_storage: ^12.4.5
+
+  # Chọn ảnh từ Thư viện / Camera Android (hỗ trợ cả Web/Desktop)
+  image_picker: ^1.1.2
+
+  # Định dạng ngày giờ tiếng Việt
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

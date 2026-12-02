@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Quyền truy cập Internet để kết nối Firebase Cloud & Firebase Storage Emulator -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <!-- Cho phép HTTP cục bộ trong bản Debug để Android Emulator kết nối Storage Emulator (10.0.2.2:9199) -->
+    <application android:usesCleartextTraffic="true" />
+</manifest>
